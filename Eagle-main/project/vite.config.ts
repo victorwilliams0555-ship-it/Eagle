@@ -26,6 +26,10 @@ export default defineConfig({
     exclude: ['lucide-react'],
   },
   preview: {
-    allowedHosts: ['eagle-k5z9.onrender.com'],
+    allowedHosts: [
+      'eagle-k5z9.onrender.com',
+      'eaglelfcu.online',
+      'www.eaglelfcu.online',
+    ],
   },
 });

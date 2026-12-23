@@ -1,0 +1,11 @@
+[functions.admin-password-reset]
+verify_jwt = false
+
+[functions.admin-delete-account]
+verify_jwt = true
+
+[functions.market-rates]
+verify_jwt = true
+
+[functions.log-failed-sign-in]
+verify_jwt = false

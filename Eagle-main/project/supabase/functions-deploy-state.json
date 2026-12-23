@@ -1,0 +1,21 @@
+{
+  "projectId": "72577986",
+  "functions": {
+    "admin-delete-account": {
+      "hasChanged": false,
+      "hash": "4da703cf326a87c7d2fb699f403c321ee525c6a5ef746f55ead91ad196fad171"
+    },
+    "admin-password-reset": {
+      "hasChanged": false,
+      "hash": "a0494494ab407339cc9f3d68e25b7bf6c72b0d63d87521ba124487b7a1e120d0"
+    },
+    "market-rates": {
+      "hasChanged": false,
+      "hash": "2a52b4c993d8d96db48cf08a4eb3bc6a33bc1c469794c652d63490be5c8878ac"
+    },
+    "log-failed-sign-in": {
+      "hasChanged": false,
+      "hash": "e01364f4b27f8f5a085575ded4ce7924da7711782b9d0584038eea2b469c8990"
+    }
+  }
+}

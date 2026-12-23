@@ -1,0 +1,3 @@
+# SPA fallback: serve the app for any path without a real file on disk
+# (covers direct visits to /admin and /admin/).
+/* /index.html 200

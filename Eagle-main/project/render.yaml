@@ -1,0 +1,24 @@
+# Render deployment configuration
+# Create a "Blueprint" in Render and point it at this repository, or enter the
+# same values by hand when creating a Static Site.
+
+services:
+  - type: web
+    name: eagle-fcu
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    pullRequestPreviewsEnabled: false
+    envVars:
+      # Both values are baked into the site at build time (Vite VITE_ vars),
+      # so they must be present BEFORE the build runs.
+      - key: VITE_SUPABASE_URL
+        sync: false
+      - key: VITE_SUPABASE_ANON_KEY
+        sync: false
+    routes:
+      # SPA fallback: any path without a real file (including /admin/ and
+      # /admin) is served the app, which routes itself via hash/pathname.
+      - type: rewrite
+        source: /*
+        destination: /index.html
